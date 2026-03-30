@@ -1,0 +1,93 @@
+/* Основний контейнер таски */
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Текст зліва, кнопки справа */
+  padding: 12px 16px;
+  background-color: var(--bg-sidebar);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  margin-bottom: 10px;
+  transition: all var(--transition-speed);
+}
+
+.task-item:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transform: translateY(-1px);
+}
+
+/* Ліва частина: Чекбокс + Текст */
+.task-item-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+/* Кастомний чекбокс (опціонально можна додати більше стилів) */
+.task-checkbox {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: var(--primary-color);
+}
+
+/* Блок з назвою та датою */
+.task-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.task-title {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-main);
+  transition: color 0.3s ease;
+}
+
+.task-date {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* Стилі для виконаної таски */
+.task-item.completed {
+  opacity: 0.6;
+}
+
+.task-item.completed .task-title {
+  text-decoration: line-through;
+  color: var(--text-muted);
+}
+
+/* Права частина: Кнопки дій */
+.task-item-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Загальний стиль для кнопок-іконок */
+.action-btn {
+  background: none; /* Прибирає сірий фон зі скріншота */
+  border: none;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s, color 0.2s;
+  color: var(--text-muted);
+}
+
+/* Ефекти для кожної кнопки */
+.star-btn:hover {
+  background-color: rgba(245, 158, 11, 0.1); /* Світло-жовтий при наведенні */
+}
+
+.delete-btn:hover {
+  background-color: rgba(239, 68, 68, 0.1); /* Світло-червоний при наведенні */
+  color: #ef4444;
+}

@@ -1,0 +1,32 @@
+{
+  "sidebar": {
+    "today": "Сьогодні",
+    "week": "Цей тиждень",
+    "calendar": "Календар",
+    "all": "Усі завдання",
+    "filters": "Фільтри",
+    "important": "Важливо",
+    "scheduled": "Заплановано",
+    "completed": "Виконано",
+    "my_lists": "Мої списки",
+    "new_list": "Новий список", 
+    "trash" : "Кошик"
+  },
+  "content": {
+    "today": "Мій день",
+    "placeholder": "Тут з'являться ваші завдання...",
+    "days": {
+      "tuesday": "Вівторок"
+    },
+    "months": {
+      "january": "січня"
+    }
+  }, 
+  "notifications": {
+    "moved_to_trash": "Переміщено в кошик",
+    "deleted_permanently": "Видалено назавжди",
+    "restored": "Завдання відновлено",
+    "view_trash": "Переглянути", 
+    "task_updated": "Завдання оновлено"
+  }
+}

@@ -1,0 +1,114 @@
+/* Основний контейнер форми */
+.task-input-form {
+  background-color: var(--bg-sidebar);
+  border-radius: 12px;
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column; /* Змінюємо на column, щоб кнопка Add Task була внизу або збоку */
+  gap: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  border: 1px solid var(--border-color);
+  margin-bottom: 24px;
+  transition: all var(--transition-speed);
+}
+
+.task-input-form:focus-within {
+  border-color: var(--primary-color);
+  box-shadow: 0 4px 15px rgba(17, 20, 212, 0.1);
+}
+
+/* Обгортка інпуту та іконок */
+.input-wrapper {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 12px;
+}
+
+/* Поле вводу */
+.task-input-field {
+  flex: 1;
+  background: none;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  color: var(--text-main);
+  padding: 4px 0;
+}
+
+.task-input-field::placeholder {
+  color: var(--text-muted);
+}
+
+/* Блок з іконками праворуч */
+.input-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-left: 12px;
+  border-left: 1px solid var(--border-color);
+}
+
+/* Іконка календаря та прихований інпут */
+.action-label {
+  position: relative;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  color: var(--text-muted);
+  transition: color 0.2s;
+}
+
+.action-label:hover {
+  color: var(--primary-color);
+}
+
+.date-input-hidden {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+/* Кнопка зірочки */
+.star-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  color: var(--text-muted);
+  transition: transform 0.2s, color 0.2s;
+}
+
+.star-toggle:hover {
+  transform: scale(1.1);
+}
+
+.star-toggle.active {
+  color: var(--accent-yellow);
+}
+
+/* Кнопка відправки форми */
+.add-task-btn {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.1s;
+  align-self: flex-end; /* Кнопка буде праворуч внизу */
+}
+
+.add-task-btn:hover {
+  opacity: 0.9;
+}
+
+.add-task-btn:active {
+  transform: scale(0.98);
+}

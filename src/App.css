@@ -1,0 +1,100 @@
+:root {
+  --primary-color: #1114D4;
+  --bg-sidebar: rgb(255, 255, 255);
+  --bg-main: #ffffff;
+  --text-main: #1f2937;
+  --text-muted: #6b7280;
+  --border-color: #e5e7eb;
+  --accent-yellow: #f59e0b;
+  --success-green: #10b981;
+  --transition-speed: 0.3s;
+}
+
+[data-theme='dark']:root {
+  --primary-color: #3b82f6;     
+  --bg-sidebar: #0f172a;       
+  --bg-main: #1e293b;         
+  --text-main: #f1f5f9;       
+  --text-muted: #94a3b8;       
+  --border-color: #334155;    
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif; 
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  transition: background-color var(--transition-speed), color var(--transition-speed);
+}
+
+.app-container {
+  display: flex; 
+  min-height: 100vh;
+  width: 100%;
+}
+
+.main-content {
+  flex: 1; /* займає весь залишковий простір */
+  background-color: var(--bg-main);
+  padding: 40px 60px;
+  overflow-y: auto; /* вертикальна прокрутка*/
+}
+
+.content-header h1 {
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--text-main);
+  margin-bottom: 4px;
+}
+
+.content-header p {
+  color: var(--text-muted);
+  font-size: 14px;
+  margin-bottom: 32px;
+}
+
+.placeholder-card {
+  background-color: var(--bg-sidebar);
+  border: 2px dashed var(--border-color);
+  border-radius: 12px;
+  padding: 40px;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between; 
+  align-items: flex-start;
+  width: 100%;
+}
+
+.theme-toggle {
+  background: var(--bg-sidebar);
+  border: 1px solid var(--border-color);
+  padding: 8px;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-speed);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.theme-toggle {
+  background: var(--bg-sidebar);
+  border: 1px solid var(--border-color);
+  padding: 8px;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-speed);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}

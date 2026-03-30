@@ -1,0 +1,37 @@
+{
+  "sidebar": {
+    "today": "Today",
+    "tomorrow": "Tomorrow",
+    "week": "This Week",
+    "calendar": "Calendar",
+    "all": "All Tasks",
+    "filters": "Filters",
+    "important": "Important",
+    "scheduled": "Scheduled",
+    "completed": "Completed",
+    "my_lists": "My Lists",
+    "new_list": "New List", 
+    "trash": "Trash"
+  },
+  "content" :
+  {
+    "today": "My Day",
+    "placeholder": "Your tasks will appear here...",
+    "days": {
+      "tuesday": "Tuesday"
+    },
+    "months": {
+      "january": "January"
+    }
+  },
+  "notifications": {
+    "moved_to_trash": "Moved to trash",
+    "deleted_permanently": "Deleted permanently",
+    "restored": "Task restored",
+    "view_trash": "View", 
+    "task_updated": "Task updated", 
+    "past_date_warning": "You are entering a task in the past. Mark it as completed?",
+    "yes": "Yes",
+    "no": "No"
+  }
+}

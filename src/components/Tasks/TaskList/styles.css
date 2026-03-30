@@ -1,0 +1,43 @@
+/* Контейнер для групованого списку */
+.task-list-grouped {
+  margin-top: 20px;
+}
+
+/* Блок часу */
+.time-block {
+  margin-bottom: 30px;
+}
+
+/* Заголовок часу з лінією */
+.time-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.time-badge {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  min-width: 60px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(17, 20, 212, 0.2);
+}
+
+.time-line {
+  flex: 1;
+  height: 1px;
+  background-color: var(--border-color);
+}
+
+/* Контейнер для тасок всередині часового блоку */
+.time-tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-left: 10px; /* Невеликий відступ, щоб таски були "під" часом */
+}
